@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf6f2">
+<meta name="description" content="Thiệp cưới online Bá Lộc & Ngọc Linh — Tiệc nhà gái Chủ Nhật 10/01/2027 tại Bản Piềng Kít, Mường Lý và Lễ thành hôn Thứ Hai 11/01/2027 tại Trung Sơn, Thanh Hóa.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tạo thiệp mời cưới | Bá Lộc & Ngọc Linh (10 & 11.01.2027)">
+<meta property="og:description" content="Trân trọng kính mời chung vui cùng hai gia đình ngày 10/01/2027 (nhà gái) và 11/01/2027 (nhà trai) tại Thanh Hóa.">
+<meta property="og:image" content="assets/image-01.webp">
+<title>Tạo thiệp mời | Bá Lộc & Ngọc Linh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#4a3c38;--wine:#945d64;--rose:#c28c91;--pale:#f8eeeb;--cream:#fbf8f4;--gold:#b69a72;--muted:#8f807b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Montserrat,Arial,sans-serif;font-weight:300}
+a{color:inherit}
+#personalizeHome{min-height:100svh;display:flex;align-items:center;justify-content:center;overflow-x:hidden;position:relative;background:
+ radial-gradient(circle at 12% 12%,rgba(218,170,169,.34),transparent 30%),
+ radial-gradient(circle at 86% 88%,rgba(195,160,125,.25),transparent 34%),
+ linear-gradient(135deg,#f7eeea 0%,#fffaf6 48%,#f1e4df 100%);padding:clamp(16px,4vw,48px)}
+#personalizeHome:before,#personalizeHome:after{content:"❀";position:fixed;color:#c18a91;opacity:.14;font-size:clamp(100px,20vw,240px);pointer-events:none;line-height:1}
+#personalizeHome:before{top:-36px;left:-28px;transform:rotate(-22deg)}
+#personalizeHome:after{right:-28px;bottom:-55px;transform:rotate(22deg)}
+.home-shell{position:relative;z-index:1;width:min(1060px,100%);min-height:min(680px,calc(100svh - 40px));display:grid;grid-template-columns:1.05fr .95fr;background:rgba(255,255,255,.85);border:1px solid #ead8d2;border-radius:10px;overflow:hidden;box-shadow:0 28px 90px rgba(97,61,64,.16)}
+.home-copy{padding:clamp(28px,4.8vw,60px);display:flex;flex-direction:column;justify-content:center}
+.home-kicker{font-size:9px;letter-spacing:.32em;color:#a8797e;text-transform:uppercase}
+.home-monogram{font:clamp(28px,4vw,48px)/1.15 "Great Vibes",cursive;color:#945d64;margin:18px 0 8px;white-space:nowrap}
+.home-heading{font:clamp(22px,3.2vw,34px)/1.28 "Playfair Display",serif;font-weight:400;color:#4a3c38;margin:0}
+.home-subtitle{font:italic 14px/1.8 "Playfair Display",serif;color:#887873;margin:14px 0 22px;max-width:440px}
+.home-date{display:flex;align-items:center;gap:12px;color:#a8797e;font-size:10px;letter-spacing:.18em;margin:0 0 18px}
+.home-date:before,.home-date:after{content:"";height:1px;background:#d9bfc0;flex:1}
+.home-subdate{font:italic 12px/1.8 "Playfair Display",serif;color:#887873;margin:-10px 0 22px;text-align:center}
+.home-form label{display:block;font-size:9px;letter-spacing:.2em;color:#8b7772;margin-bottom:8px;font-weight:500}
+.home-form input{width:100%;height:50px;border:1px solid #dec9c2;background:#fffdfb;padding:0 16px;color:#4a3c38;font:14px Montserrat;outline:none;transition:.2s;border-radius:4px}
+.home-form input:focus{border-color:#ad747c;box-shadow:0 0 0 3px rgba(173,116,124,.12)}
+.home-form input::placeholder{color:#b9aaa4}
+.home-primary{width:100%;border:0;margin-top:12px;padding:15px 18px;background:linear-gradient(105deg,#87565e,#b17c80);color:white;font:500 10px Montserrat;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;border-radius:4px;box-shadow:0 9px 22px rgba(135,86,94,.2);transition:transform .2s,box-shadow .2s}
+.home-primary:hover{transform:translateY(-2px);box-shadow:0 13px 26px rgba(135,86,94,.28)}
+#generatedInvite{display:none;margin-top:16px;padding:14px;background:#f8efec;border:1px solid #ead8d2;border-radius:6px}
+#generatedInvite.show{display:block}
+#generatedInvite .generated-title{font:italic 14px "Playfair Display",serif;color:#84575e;margin-bottom:7px}
+#inviteUrl{width:100%;padding:10px;border:1px solid #e3d1cb;background:white;color:#786c67;font:11px Montserrat;border-radius:4px}
+.generated-actions{display:flex;gap:8px;margin-top:9px}
+.generated-actions button,.generated-actions a{flex:1;text-align:center;text-decoration:none;border:0;padding:11px 8px;background:#945d64;color:white;font:500 10px Montserrat;letter-spacing:.08em;cursor:pointer;border-radius:4px}
+.generated-actions .light{background:#e8d7d2;color:#6f5556}
+.home-help{font-size:11px;line-height:1.7;color:#a3948d;margin:16px 0 0}
+.home-links{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.home-secondary{border:0;background:transparent;color:#945d64;text-decoration:underline;text-underline-offset:4px;font:500 11px Montserrat;cursor:pointer;padding:0}
+.home-visual{position:relative;min-height:550px;background:#d8d0cc;overflow:hidden}
+.home-visual img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center 36%;filter:saturate(.86)}
+.home-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(45,29,31,.05),rgba(45,29,31,.06) 48%,rgba(45,29,31,.62))}
+.home-visual-caption{position:absolute;z-index:1;left:24px;right:24px;bottom:34px;text-align:center;color:white}
+.home-visual-caption .script{font:clamp(28px,4vw,46px) "Great Vibes",cursive;text-shadow:0 2px 14px #39252b55;white-space:nowrap}
+.home-visual-caption p{margin:9px 0 0;font-size:9px;letter-spacing:.25em;text-transform:uppercase}
+.home-seal{position:absolute;z-index:2;top:25px;right:25px;width:78px;height:78px;border:1px solid #ffffffa8;border-radius:50%;display:grid;place-items:center;color:white;text-align:center;font:9px/1.5 "Playfair Display",serif;letter-spacing:.1em}
+#flowerLayer{position:fixed;inset:0;z-index:9;pointer-events:none;overflow:hidden}
+.falling-petal{position:absolute;top:-35px;left:var(--left);font-size:var(--size);color:var(--tone);opacity:0;filter:drop-shadow(0 2px 3px rgba(135,86,94,.13));animation:petalDrift var(--duration) linear forwards;will-change:transform,opacity}
+@keyframes petalDrift{0%{transform:translate3d(0,-4vh,0) rotate(0deg);opacity:0}8%{opacity:.7}55%{transform:translate3d(var(--drift),52vh,0) rotate(220deg);opacity:.65}100%{transform:translate3d(calc(var(--drift) * -0.25),112vh,0) rotate(520deg);opacity:0}}
+@media(max-width:760px){
+ #personalizeHome{padding:12px;align-items:flex-start}
+ .home-shell{grid-template-columns:1fr;min-height:auto;margin:auto}
+ .home-copy{padding:28px 22px 26px;order:2}
+ .home-visual{min-height:37svh;max-height:390px;order:1}
+ .home-visual-caption{bottom:20px}
+ .home-seal{width:62px;height:62px;top:14px;right:14px;font-size:8px}
+ .home-monogram{margin:10px 0 5px;font-size:clamp(28px,8vw,44px)}
+ .home-visual-caption .script{font-size:clamp(28px,8vw,44px)}
+ .home-subtitle{margin:10px 0 18px}
+}
+@media(prefers-reduced-motion:reduce){.falling-petal{display:none!important}.home-primary{transition:none}}
+</style>
+</head>
+<body>
+<main id="personalizeHome" aria-label="Trang chủ tạo thiệp cưới cá nhân hóa">
+ <div class="home-shell">
+  <div class="home-copy">
+   <div class="home-kicker">Wedding invitation · Bá Lộc & Ngọc Linh</div>
+   <div class="home-monogram">Bá Lộc <span style="font-family:'Playfair Display',serif;font-size:.55em">&</span> Ngọc Linh</div>
+   <h1 class="home-heading">Một lời mời riêng,<br>một ngày thật đáng nhớ</h1>
+   <p class="home-subtitle">Tạo thiệp cưới cá nhân hóa để gửi đến từng người thân, bạn bè. Hãy nhập tên người nhận để tạo đường dẫn thiệp riêng.</p>
+   <div class="home-date">NHÀ TRAI · 10:00 · 11.01.2027</div>
+   <p class="home-subdate">Nhà gái · 10:30 · 10.01.2027 · Bản Piềng Kít, xã Mường Lý, Thanh Hóa</p>
+   <form class="home-form" id="guestCreateForm">
+    <label for="homeGuestName">TÊN NGƯỜI NHẬN THIỆP</label>
+    <input id="homeGuestName" type="text" maxlength="100" autocomplete="name" placeholder="Ví dụ: Anh Minh và gia đình" required>
+    <button class="home-primary" type="submit">Tạo thiệp cá nhân hóa&nbsp; ♡</button>
+   </form>
+   <div id="generatedInvite">
+    <div class="generated-title">Đường dẫn thiệp riêng đã sẵn sàng</div>
+    <input id="inviteUrl" readonly aria-label="Đường dẫn thiệp cá nhân hóa">
+    <div class="generated-actions">
+     <button type="button" onclick="copyPersonalInvite()">Sao chép link</button>
+     <a id="previewInvite" class="light" href="thiep.html">Xem thiệp</a>
+    </div>
+   </div>
+   <p class="home-help">Mỗi tên khách mời sẽ tạo một đường dẫn riêng. Khách mở link sẽ thấy lời chào nổi bật mang tên của mình.</p>
+   <div class="home-links">
+    <a class="home-secondary" href="thiep.html">Xem trước thiệp cưới ↗</a>
+    <a class="home-secondary" href="tong-hop-loi-chuc.html">Tổng hợp lời chúc của mọi người ♡</a>
+   </div>
+  </div>
+  <div class="home-visual">
+   <img src="assets/image-01.webp" alt="Ảnh cưới Bá Lộc và Ngọc Linh">
+   <div class="home-seal">SAVE<br>THE<br>DATE</div>
+   <div class="home-visual-caption"><div class="script">Bá Lộc & Ngọc Linh</div><p>Our wedding day · Trung Sơn, Thanh Hóa</p></div>
+  </div>
+ </div>
+</main>
+<div id="flowerLayer" aria-hidden="true"></div>
+
+<script>
+function buildInvitationLink(name){
+  const target = new URL('thiep.html', window.location.href);
+  target.searchParams.set('to', name);
+  return target.href;
+}
+function createPersonalInvite(event){
+  event.preventDefault();
+  const input = document.getElementById('homeGuestName');
+  const name = input.value.trim();
+  if(!name){ input.focus(); return; }
+  const link = buildInvitationLink(name);
+  document.getElementById('inviteUrl').value = link;
+  document.getElementById('previewInvite').href = link;
+  document.getElementById('generatedInvite').classList.add('show');
+}
+async function copyPersonalInvite(){
+  const field = document.getElementById('inviteUrl');
+  const link = field.value;
+  try{
+    if(navigator.clipboard && window.isSecureContext){
+      await navigator.clipboard.writeText(link);
+    }else{
+      field.focus(); field.select();
+      const copied = document.execCommand('copy');
+      if(!copied) throw new Error('copy unavailable');
+    }
+    const button = document.querySelector('#generatedInvite .generated-actions button');
+    const old = button.textContent;
+    button.textContent = 'Đã sao chép ✓';
+    setTimeout(()=>button.textContent=old,1800);
+  }catch(error){
+    field.focus(); field.select();
+    const button = document.querySelector('#generatedInvite .generated-actions button');
+    button.textContent = 'Chọn link rồi sao chép';
+  }
+}
+function releaseFlower(){
+  const layer = document.getElementById('flowerLayer');
+  if(!layer || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if(layer.childElementCount > 20) return;
+  const flower = document.createElement('span');
+  flower.className = 'falling-petal';
+  flower.textContent = ['✿','❀','❁','❃','✽'][Math.floor(Math.random()*5)];
+  flower.style.setProperty('--left',(Math.random()*100)+'vw');
+  flower.style.setProperty('--size',(12+Math.random()*16)+'px');
+  flower.style.setProperty('--duration',(8+Math.random()*7)+'s');
+  flower.style.setProperty('--drift',(-80+Math.random()*160)+'px');
+  flower.style.setProperty('--tone',['#c98f9a','#e2b9b7','#d9c0a0','#f0d6d2'][Math.floor(Math.random()*4)]);
+  layer.appendChild(flower);
+  setTimeout(()=>flower.remove(),16000);
+}
+document.addEventListener('DOMContentLoaded',()=>{
+  document.getElementById('guestCreateForm').addEventListener('submit',createPersonalInvite);
+  for(let i=0;i<8;i++) setTimeout(releaseFlower,i*280);
+  setInterval(releaseFlower,760);
+});
+</script>
+</body>
+</html>
